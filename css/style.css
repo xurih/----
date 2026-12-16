@@ -231,6 +231,8 @@ em{font-style:italic}
 .contact-info-icon{width:40px;height:40px;border:1px solid var(--gray-dark);display:flex;align-items:center;justify-content:center;font-size:.85rem;color:var(--gray);flex-shrink:0}
 .contact-info-text h4{font-family:var(--font-sans);font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gray);margin-bottom:6px}
 .contact-info-text p{font-family:var(--font-light);font-size:1rem;color:var(--gray-light)}
+.contact-info-text a{color:inherit;transition:color 0.3s ease}
+.contact-info-text a:hover{color:var(--white)}
 .contact-social{display:flex;gap:12px;margin-top:8px}
 .social-btn{width:40px;height:40px;border:1px solid var(--gray-dark);display:flex;align-items:center;justify-content:center;font-size:.85rem;color:var(--gray);transition:var(--tr)}
 .social-btn:hover{border-color:var(--white);color:var(--white)}
