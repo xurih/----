@@ -204,12 +204,20 @@ document.addEventListener('DOMContentLoaded', function () {
       var hold       = 600;
 
       // Text groups: 4 groups × 3 photos = 12
-      var textGroups = [
-        ['廢墟不是可怕的地方', '而是人們遺忘的地方'],
-        ['廢墟曾經的輝煌故事', '現在只能用鏡頭記錄'],
-        ['再也無人光顧的景點', '沒有歡笑聲的樂園'],
-        ['人去樓空的餐廳', '灰塵沉積的走廊'],
-      ];
+      function introCaptions() {
+        var tr = (window.XupicsI18n && window.XupicsI18n.t) ? window.XupicsI18n.t : function (k) { return k; };
+        return [
+          [tr('intro.caption1a'), tr('intro.caption1b')],
+          [tr('intro.caption2a'), tr('intro.caption2b')],
+          [tr('intro.caption3a'), tr('intro.caption3b')],
+          [tr('intro.caption4a'), tr('intro.caption4b')],
+        ];
+      }
+      var textGroups = introCaptions();
+      document.addEventListener('xupics:langchange', function () {
+        textGroups = introCaptions();
+        currentGroup = -1;
+      });
 
       var currentGroup = -1;
 

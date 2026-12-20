@@ -4,7 +4,7 @@
   <!-- domain: xupics.com -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>汐日攝影 | XUPICS PHOTOGRAPHY</title>
+  <title data-i18n-title="meta.title">汐日攝影 | XUPICS PHOTOGRAPHY</title>
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -54,7 +54,7 @@
 
     <!-- Phase 2: Cinematic title card -->
     <div class="intro-phase" id="introPhase2">
-      <p class="intro-tagline" id="introTagline">紀錄廢墟曾經的輝煌</p>
+      <p class="intro-tagline" id="introTagline" data-i18n="intro.tagline">紀錄廢墟曾經的輝煌</p>
       <div class="p2-accent-line" id="p2AccentLine"></div>
       <div class="intro-brand-chars" id="introBrandChars">
         <span class="ibc">汐</span>
@@ -86,7 +86,7 @@
         <div class="intro-photo-progress" id="photoProgress"></div>
         <div class="intro-photo-num" id="photoNum"></div>
         <div class="intro-p3-label">XUPICS PHOTOGRAPHY</div>
-        <div class="intro-p3-brand">廢墟紀錄 · URBAN RUINS</div>
+        <div class="intro-p3-brand" data-i18n="intro.p3brand">廢墟紀錄 · URBAN RUINS</div>
         <div class="intro-p3-corner tl"></div>
         <div class="intro-p3-corner tr"></div>
         <div class="intro-p3-corner bl"></div>
@@ -116,12 +116,22 @@
         <img src="logo/logo.png" alt="XUPICS PHOTOGRAPHY" class="logo-img" />
       </a>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#home" class="nav-link">首頁</a></li>
-        <li><a href="#about" class="nav-link">關於</a></li>
-        <li><a href="#portfolio" class="nav-link">作品集</a></li>
-        <li><a href="#contact" class="nav-link">聯絡</a></li>
+        <li><a href="#home" class="nav-link" data-i18n="nav.home">首頁</a></li>
+        <li><a href="#about" class="nav-link" data-i18n="nav.about">關於</a></li>
+        <li><a href="#portfolio" class="nav-link" data-i18n="nav.portfolio">作品集</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav.contact">聯絡</a></li>
       </ul>
-      <button class="nav-toggle" id="navToggle" aria-label="選單">
+      <div class="lang-switch nav-lang" data-lang-switch>
+        <button type="button" class="lang-switch-toggle" aria-expanded="false" aria-haspopup="listbox">
+          <span data-lang-label data-i18n="lang.label">繁體中文</span>
+          <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+        </button>
+        <div class="lang-switch-menu" role="listbox">
+          <button type="button" role="option" data-set-lang="zh" data-i18n="lang.zh">繁體中文</button>
+          <button type="button" role="option" data-set-lang="en" data-i18n="lang.en">English</button>
+        </div>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="選單" data-i18n-aria="nav.menu">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -139,12 +149,12 @@
     <div class="hero-overlay"></div>
     <div class="hero-content">
       <p class="hero-subtitle">XUPICS PHOTOGRAPHY</p>
-      <h1 class="hero-title">
+      <h1 class="hero-title" data-i18n-html="hero.title">
         <span>紀錄廢墟</span><em>曾經的輝煌</em>
       </h1>
       <div class="hero-divider"></div>
-      <p class="hero-desc">汐日攝影始於 2017 年，拍攝建築，也記錄人們離開後留下的痕跡。</p>
-      <a href="#portfolio" class="btn-primary">探索作品</a>
+      <p class="hero-desc" data-i18n="hero.desc">汐日攝影始於 2017 年，拍攝建築，也記錄人們離開後留下的痕跡。</p>
+      <a href="#portfolio" class="btn-primary" data-i18n="hero.cta">探索作品</a>
     </div>
     <div class="hero-scroll">
       <span>SCROLL</span>
@@ -164,24 +174,24 @@
         </div>
         <div class="about-content reveal delay-2">
           <p class="section-label">ABOUT</p>
-          <h2 class="section-title">關於<br /><em>汐日攝影</em></h2>
+          <h2 class="section-title" data-i18n-html="about.title">關於<br /><em>汐日攝影</em></h2>
           <div class="section-divider"></div>
-          <p class="about-text">2018 年的我，沒有探險的那個膽子，更別說踏進廢墟攝影，因為當時家人也不會同意。那時一直對廢墟抱持著好奇的心，直到 2022 年，我走到現場，看了那些早在網路上看了好幾年的廢墟——八仙樂園、翡翠灣……我對這些地方感到可惜，前身是那麼好玩、那麼美好的景點。我希望能在快門的瞬間，記錄這些廢墟曾經的輝煌。</p>
-          <p class="about-text">廢墟不是恐怖的東西。每一座廢墟都擁有著它自己的故事，曾經給人們美好回憶的地方，現在只能透過相機快門，紀錄最後的身影。</p>
+          <p class="about-text" data-i18n="about.p1">2018 年的我，沒有探險的那個膽子，更別說踏進廢墟攝影，因為當時家人也不會同意。那時一直對廢墟抱持著好奇的心，直到 2022 年，我走到現場，看了那些早在網路上看了好幾年的廢墟——八仙樂園、翡翠灣……我對這些地方感到可惜，前身是那麼好玩、那麼美好的景點。我希望能在快門的瞬間，記錄這些廢墟曾經的輝煌。</p>
+          <p class="about-text" data-i18n="about.p2">廢墟不是恐怖的東西。每一座廢墟都擁有著它自己的故事，曾經給人們美好回憶的地方，現在只能透過相機快門，紀錄最後的身影。</p>
           <div class="about-stats">
             <div class="stat-item">
               <span class="stat-num">10<em>+</em></span>
-              <span class="stat-label">廢墟探索</span>
+              <span class="stat-label" data-i18n="about.stat1">廢墟探索</span>
             </div>
             <div class="stat-divider"></div>
             <div class="stat-item">
-              <span class="stat-num">4<em>年</em></span>
-              <span class="stat-label">攝影年資</span>
+              <span class="stat-num">4<em data-i18n="about.stat2unit">年</em></span>
+              <span class="stat-label" data-i18n="about.stat2">攝影年資</span>
             </div>
             <div class="stat-divider"></div>
             <div class="stat-item">
               <span class="stat-num">10<em>+</em></span>
-              <span class="stat-label">展出作品</span>
+              <span class="stat-label" data-i18n="about.stat3">展出作品</span>
             </div>
           </div>
         </div>
@@ -194,16 +204,16 @@
     <div class="container">
       <div class="section-header reveal">
         <p class="section-label">PORTFOLIO</p>
-        <h2 class="section-title">作品<em>集</em></h2>
+        <h2 class="section-title" data-i18n-html="portfolio.title">作品<em>集</em></h2>
         <div class="section-divider center"></div>
-        <p class="section-desc">每一次的快門，都是紀錄著廢墟曾經的輝煌</p>
+        <p class="section-desc" data-i18n="portfolio.desc">每一次的快門，都是紀錄著廢墟曾經的輝煌</p>
       </div>
       <div class="portfolio-filter reveal">
-        <button class="filter-btn active" data-filter="all">全部</button>
-        <button class="filter-btn" data-filter="ruin">廢墟</button>
-        <button class="filter-btn" data-filter="architecture">建築</button>
-        <button class="filter-btn" data-filter="interior">室內</button>
-        <button class="filter-btn" data-filter="detail">細節</button>
+        <button class="filter-btn active" data-filter="all" data-i18n="filter.all">全部</button>
+        <button class="filter-btn" data-filter="ruin" data-i18n="filter.ruin">廢墟</button>
+        <button class="filter-btn" data-filter="architecture" data-i18n="filter.architecture">建築</button>
+        <button class="filter-btn" data-filter="interior" data-i18n="filter.interior">室內</button>
+        <button class="filter-btn" data-filter="detail" data-i18n="filter.detail">細節</button>
       </div>
       <div class="portfolio-grid reveal">
 
@@ -215,8 +225,8 @@
               <div class="portfolio-number">01</div>
             </div>
             <div class="portfolio-overlay">
-              <p class="portfolio-cat">廢墟攝影</p>
-              <h3 class="portfolio-name">海中天</h3>
+              <p class="portfolio-cat" data-i18n="portfolio.cat">廢墟攝影</p>
+              <h3 class="portfolio-name" data-i18n="work.haiZhongTian">海中天</h3>
               <div class="portfolio-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
             </div>
           </a>
@@ -230,8 +240,8 @@
               <div class="portfolio-number">02</div>
             </div>
             <div class="portfolio-overlay">
-              <p class="portfolio-cat">廢墟攝影</p>
-              <h3 class="portfolio-name">地中海俱樂部</h3>
+              <p class="portfolio-cat" data-i18n="portfolio.cat">廢墟攝影</p>
+              <h3 class="portfolio-name" data-i18n="work.diZhongHai">地中海俱樂部</h3>
               <div class="portfolio-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
             </div>
           </a>
@@ -245,8 +255,8 @@
               <div class="portfolio-number">03</div>
             </div>
             <div class="portfolio-overlay">
-              <p class="portfolio-cat">廢墟攝影</p>
-              <h3 class="portfolio-name">峇里島</h3>
+              <p class="portfolio-cat" data-i18n="portfolio.cat">廢墟攝影</p>
+              <h3 class="portfolio-name" data-i18n="work.bali">峇里島</h3>
               <div class="portfolio-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
             </div>
           </a>
@@ -260,8 +270,8 @@
               <div class="portfolio-number">04</div>
             </div>
             <div class="portfolio-overlay">
-              <p class="portfolio-cat">廢墟攝影</p>
-              <h3 class="portfolio-name">八仙水上樂園</h3>
+              <p class="portfolio-cat" data-i18n="portfolio.cat">廢墟攝影</p>
+              <h3 class="portfolio-name" data-i18n="work.baXian">八仙水上樂園</h3>
               <div class="portfolio-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
             </div>
           </a>
@@ -274,8 +284,8 @@
               <div class="portfolio-number">05</div>
             </div>
             <div class="portfolio-overlay">
-              <p class="portfolio-cat">廢墟攝影</p>
-              <h3 class="portfolio-name">地中海 · 室內</h3>
+              <p class="portfolio-cat" data-i18n="portfolio.cat">廢墟攝影</p>
+              <h3 class="portfolio-name" data-i18n="work.diZhongHaiInterior">地中海 · 室內</h3>
               <div class="portfolio-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
             </div>
           </a>
@@ -288,8 +298,8 @@
               <div class="portfolio-number">06</div>
             </div>
             <div class="portfolio-overlay">
-              <p class="portfolio-cat">廢墟攝影</p>
-              <h3 class="portfolio-name">海中天 · 長廊</h3>
+              <p class="portfolio-cat" data-i18n="portfolio.cat">廢墟攝影</p>
+              <h3 class="portfolio-name" data-i18n="work.haiZhongTianCorridor">海中天 · 長廊</h3>
               <div class="portfolio-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
             </div>
           </a>
@@ -302,8 +312,8 @@
               <div class="portfolio-number">07</div>
             </div>
             <div class="portfolio-overlay">
-              <p class="portfolio-cat">廢墟攝影</p>
-              <h3 class="portfolio-name">海中天 · 廢棄泳池</h3>
+              <p class="portfolio-cat" data-i18n="portfolio.cat">廢墟攝影</p>
+              <h3 class="portfolio-name" data-i18n="work.haiZhongTianPool">海中天 · 廢棄泳池</h3>
               <div class="portfolio-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
             </div>
           </a>
@@ -316,8 +326,8 @@
               <div class="portfolio-number">08</div>
             </div>
             <div class="portfolio-overlay">
-              <p class="portfolio-cat">廢墟攝影</p>
-              <h3 class="portfolio-name">地中海 · 長廊盡頭</h3>
+              <p class="portfolio-cat" data-i18n="portfolio.cat">廢墟攝影</p>
+              <h3 class="portfolio-name" data-i18n="work.diZhongHaiEnd">地中海 · 長廊盡頭</h3>
               <div class="portfolio-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
             </div>
           </a>
@@ -325,7 +335,7 @@
 
       </div>
       <div class="portfolio-cta reveal">
-        <a href="#contact" class="btn-secondary">聯絡我們 <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#contact" class="btn-secondary"><span data-i18n="portfolio.cta">聯絡我們</span> <i class="fa-solid fa-arrow-right"></i></a>
       </div>
     </div>
   </section>
@@ -334,8 +344,8 @@
   <section class="quote-banner">
     <div class="quote-inner">
       <i class="fa-solid fa-quote-left quote-icon"></i>
-      <p class="quote-text">「廢墟不是終結，是時間誠實的告白——它比任何活著的建築，都更能說出曾經有人在這裡存在過。」</p>
-      <span class="quote-author">— 汐日攝影</span>
+      <p class="quote-text" data-i18n="quote.text">「廢墟不是終結，是時間誠實的告白——它比任何活著的建築，都更能說出曾經有人在這裡存在過。」</p>
+      <span class="quote-author" data-i18n="quote.author">— 汐日攝影</span>
     </div>
   </section>
 
@@ -344,23 +354,23 @@
     <div class="container">
       <div class="section-header reveal">
         <p class="section-label">CONTACT</p>
-        <h2 class="section-title">聯絡<em>我們</em></h2>
+        <h2 class="section-title" data-i18n-html="contact.title">聯絡<em>我們</em></h2>
         <div class="section-divider center"></div>
-        <p class="section-desc">有任何合作、購買或探索計畫，歡迎與我們聯繫</p>
+        <p class="section-desc" data-i18n="contact.desc">有任何合作、購買或探索計畫，歡迎與我們聯繫</p>
       </div>
       <div class="contact-grid">
         <div class="contact-info reveal delay-1">
           <div class="contact-info-item">
             <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
             <div class="contact-info-text">
-              <h4>電子信箱</h4>
+              <h4 data-i18n="contact.email">電子信箱</h4>
               <p><a href="mailto:info@xuplus.com.tw">info@xuplus.com.tw</a></p>
             </div>
           </div>
           <div class="contact-info-item">
             <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
             <div class="contact-info-text">
-              <h4>電話</h4>
+              <h4 data-i18n="contact.phone">電話</h4>
               <p><a href="tel:+886226712142">02-2671-2142</a></p>
             </div>
           </div>
@@ -376,34 +386,44 @@
         <a href="#home" class="footer-mark" aria-label="XUPICS PHOTOGRAPHY">
           <img src="logo/mark.png" alt="" width="40" height="40" />
         </a>
+                <div class="lang-switch footer-lang" data-lang-switch>
+          <button type="button" class="lang-switch-toggle" aria-expanded="false" aria-haspopup="listbox">
+            <span data-lang-label data-i18n="lang.label">繁體中文</span>
+            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </button>
+          <div class="lang-switch-menu" role="listbox">
+            <button type="button" role="option" data-set-lang="zh" data-i18n="lang.zh">繁體中文</button>
+            <button type="button" role="option" data-set-lang="en" data-i18n="lang.en">English</button>
+          </div>
+        </div>
         <p class="footer-copy">&copy; 2026 XUPICS PHOTOGRAPHY</p>
-        <a class="footer-privacy" href="https://xuplus.com.tw/legal" target="_blank" rel="noopener noreferrer">隱私政策</a>
+        <a class="footer-privacy" href="https://xuplus.com.tw/legal" target="_blank" rel="noopener noreferrer" data-i18n="footer.privacy">隱私政策</a>
       </div>
 
-      <nav class="footer-map" aria-label="網站地圖">
+      <nav class="footer-map" aria-label="網站地圖" data-i18n-aria="footer.sitemap">
         <div class="footer-col">
-          <h3>導覽</h3>
-          <a href="#home">首頁</a>
-          <a href="#about">關於</a>
-          <a href="#portfolio">作品集</a>
-          <a href="#contact">聯絡我們</a>
+          <h3 data-i18n="footer.nav">導覽</h3>
+          <a href="#home" data-i18n="footer.home">首頁</a>
+          <a href="#about" data-i18n="footer.about">關於</a>
+          <a href="#portfolio" data-i18n="footer.portfolio">作品集</a>
+          <a href="#contact" data-i18n="footer.contactUs">聯絡我們</a>
         </div>
         <div class="footer-col">
-          <h3>集團</h3>
-          <span>汐日設計股份有限公司</span>
-          <a href="https://xuplus.com.tw" target="_blank" rel="noopener noreferrer">汐日設計集團</a>
-          <a href="https://xuplus.com.tw/about" target="_blank" rel="noopener noreferrer">關於我們</a>
+          <h3 data-i18n="footer.group">集團</h3>
+          <span data-i18n="footer.company">汐日設計股份有限公司</span>
+          <a href="https://xuplus.com.tw" target="_blank" rel="noopener noreferrer" data-i18n="footer.groupLink">汐日設計集團</a>
+          <a href="https://xuplus.com.tw/about" target="_blank" rel="noopener noreferrer" data-i18n="footer.aboutUs">關於我們</a>
         </div>
         <div class="footer-col">
-          <h3>聯絡</h3>
+          <h3 data-i18n="footer.contact">聯絡</h3>
           <a href="mailto:info@xuplus.com.tw">info@xuplus.com.tw</a>
           <a href="tel:+886226712142">02-2671-2142</a>
         </div>
         <div class="footer-col">
-          <h3>政策</h3>
-          <a href="https://xuplus.com.tw/cookies" target="_blank" rel="noopener noreferrer">Cookie 政策</a>
-          <a href="https://xuplus.com.tw/legal" target="_blank" rel="noopener noreferrer">隱私政策</a>
-          <a href="https://xuplus.com.tw/legal" target="_blank" rel="noopener noreferrer">使用者政策</a>
+          <h3 data-i18n="footer.policy">政策</h3>
+          <a href="https://xuplus.com.tw/cookies" target="_blank" rel="noopener noreferrer" data-i18n="footer.cookies">Cookie 政策</a>
+          <a href="https://xuplus.com.tw/legal" target="_blank" rel="noopener noreferrer" data-i18n="footer.privacy">隱私政策</a>
+          <a href="https://xuplus.com.tw/legal" target="_blank" rel="noopener noreferrer" data-i18n="footer.userPolicy">使用者政策</a>
         </div>
       </nav>
     </div>
@@ -411,6 +431,7 @@
 
   <!-- Lenis Smooth Scroll -->
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
   <script src="js/gallery.js"></script>
 </body>

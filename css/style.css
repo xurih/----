@@ -94,11 +94,11 @@ em{font-style:italic}
 /* Navbar */
 .navbar{position:fixed;top:0;left:0;width:100%;z-index:1000;padding:24px 0;transition:background var(--tr),padding var(--tr)}
 .navbar.scrolled{background:rgba(0,0,0,.96);padding:14px 0;border-bottom:1px solid rgba(255,255,255,.05)}
-.nav-container{max-width:1200px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between}
+.nav-container{max-width:1200px;margin:0 auto;padding:0 40px;display:flex;align-items:center;gap:16px}
 .nav-logo{display:flex;align-items:center}
 .logo-img{height:44px;width:auto;filter:brightness(0) invert(1);transition:var(--tr)}
 .logo-img:hover{opacity:.75}
-.nav-links{display:flex;align-items:center;gap:40px}
+.nav-links{display:flex;align-items:center;gap:40px;margin-left:auto}
 .nav-link{font-family:var(--font-sans);font-size:.7rem;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--gray-light);transition:color var(--tr);position:relative}
 .nav-link::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:var(--white);transition:width var(--tr)}
 .nav-link:hover,.nav-link.active{color:var(--white)}

@@ -601,6 +601,20 @@ body.site-enter .navbar {
 .form-select{-webkit-appearance:none;appearance:none;cursor:pointer;color:var(--gray)}
 .form-select option{background:var(--dark-1);color:var(--white)}
 
+/* Language switcher */
+.lang-switch{position:relative;display:inline-flex;flex-direction:column;align-items:flex-start}
+.lang-switch-toggle{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:transparent;color:var(--gray-light);font-family:var(--font-sans);font-size:.7rem;letter-spacing:.08em;transition:border-color .25s ease,color .25s ease}
+.lang-switch-toggle:hover,.lang-switch.is-open .lang-switch-toggle{border-color:rgba(255,255,255,.55);color:var(--white)}
+.lang-switch-toggle i{font-size:.55rem;opacity:.7;transition:transform .25s ease}
+.lang-switch.is-open .lang-switch-toggle i{transform:rotate(180deg)}
+.lang-switch-menu{position:absolute;top:calc(100% + 8px);left:0;min-width:100%;padding:6px;border:1px solid rgba(255,255,255,.18);border-radius:12px;background:rgba(10,10,10,.96);display:none;z-index:30;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+.lang-switch.is-open .lang-switch-menu{display:flex;flex-direction:column;gap:2px}
+.lang-switch-menu button{width:100%;text-align:left;padding:10px 12px;border:0;border-radius:8px;background:transparent;color:var(--gray-light);font-family:var(--font-sans);font-size:.72rem;letter-spacing:.04em}
+.lang-switch-menu button:hover,.lang-switch-menu button.is-active{background:rgba(255,255,255,.08);color:var(--white)}
+.nav-lang{margin-left:auto;margin-right:16px}
+.footer-lang{margin-bottom:4px}
+.footer-lang .lang-switch-toggle{border-color:rgba(255,255,255,.22);color:var(--gray)}
+
 .footer{padding:72px 48px 64px;background:var(--black);color:var(--white);border-top:1px solid var(--dark-3)}
 .footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(160px,220px) 1fr;gap:48px 64px;align-items:start}
 .footer-brand-col{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
