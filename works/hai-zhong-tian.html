@@ -1,10 +1,22 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="en">
 <head>
   <!-- domain: xupics.com -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title data-i18n-title="work.hai.metaTitle">海中天 — 汐日攝影</title>
+  <script>
+    (function () {
+      try {
+        var l = localStorage.getItem('xupics-lang') || 'en';
+        l = String(l).toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en';
+        document.documentElement.lang = l === 'zh' ? 'zh-TW' : 'en';
+        document.documentElement.setAttribute('data-lang', l);
+      } catch (e) {
+        document.documentElement.lang = 'en';
+      }
+    })();
+  </script>
+  <title data-i18n-title="work.hai.metaTitle">Hai Zhong Tian — XUPICS</title>
   <meta property="og:type" content="article" />
   <meta property="og:title" content="海中天 — 汐日攝影" />
   <meta property="og:description" content="有些地方的消失，不需要理由，只需要一個期限。淡水海中天餐廳廢墟攝影紀錄。" />
@@ -30,7 +42,7 @@
 <body>
     <div class="lang-switch work-lang" data-lang-switch>
     <button type="button" class="lang-switch-toggle" aria-expanded="false" aria-haspopup="listbox">
-      <span data-lang-label data-i18n="lang.label">繁體中文</span>
+      <span data-lang-label data-i18n="lang.label">English</span>
       <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
     </button>
     <div class="lang-switch-menu" role="listbox">
@@ -40,32 +52,32 @@
   </div>
 
   <a href="../index.html#portfolio" class="back-btn">
-    <i class="fa-solid fa-arrow-left"></i><span data-i18n="work.back">返回作品集</span>
+    <i class="fa-solid fa-arrow-left"></i><span data-i18n="work.back">Back to portfolio</span>
   </a>
   <section class="work-hero">
     <div class="work-hero-img" style="background-image:url('../海中天作品01/1.png')"></div>
     <div class="work-hero-overlay"></div>
     <div class="work-hero-content">
-      <p class="work-series" data-i18n="work.hai.series">廢墟攝影 · 系列 01</p>
-      <h1 class="work-title" data-i18n="work.haiZhongTian">海中天</h1>
-      <p class="work-subtitle" data-i18n="work.hai.subtitle">淡水海中天餐廳 · 新北市</p>
+      <p class="work-series" data-i18n="work.hai.series">Ruin photography · Series 01</p>
+      <h1 class="work-title" data-i18n="work.haiZhongTian">Hai Zhong Tian</h1>
+      <p class="work-subtitle" data-i18n="work.hai.subtitle">Tamsui Hai Zhong Tian Restaurant · New Taipei</p>
     </div>
     <div class="work-scroll-hint"><span>SCROLL</span><div class="work-scroll-line"></div></div>
   </section>
   <section class="work-story">
     <div class="work-story-inner">
-      <div class="work-story-label"><span data-i18n="work.storyLabel">故事</span></div>
+      <div class="work-story-label"><span data-i18n="work.storyLabel">The Story</span></div>
       <div class="work-story-text">
-        <h2 class="story-title" data-i18n="work.hai.storyTitle">不是遺棄，是租約到期</h2>
-        <p data-i18n="work.hai.p1">淡水河口邊，有一棟建築曾以「海中天」為名。那是一間餐廳，坐擁觀音山與淡水河的景致，全盛時期這裡人聲鼎沸，婚宴、家庭聚餐、情侶約會——所有人都來這裡，對著窗外的水面許願。</p>
-        <p data-i18n="work.hai.p2">它的結束沒有戲劇性。不是一場大火，不是一夕倒閉，而是一紙再平常不過的公文——土地租約到期，地主收回，一切就這樣停在某一個普通的日子裡。餐廳的人拿走了能帶走的，剩下的，就留給時間處理。</p>
-        <p data-i18n="work.hai.p3">我踏入這裡的那天，陽光從破損的窗縫斜斜射進，打在積了塵的地板上。椅子還整齊地排著，桌布已經泛黃，牆上的裝飾畫還掛在原位。沒有人刻意破壞什麼——這裡只是被合法地、安靜地放棄了。</p>
-        <p data-i18n="work.hai.p4">某種程度上，這比廢棄更令人難受。不是無人問津，而是有人清清楚楚地知道，時間到了，就走。</p>
-        <p class="story-closing" data-i18n="work.hai.closing">有些地方的消失，不需要理由，只需要一個期限。而那個期限，往往比任何災難都更殘忍。</p>
+        <h2 class="story-title" data-i18n="work.hai.storyTitle">Not abandonment—a lease that ended</h2>
+        <p data-i18n="work.hai.p1">By the Tamsui River mouth stood a building once called Hai Zhong Tian. It was a restaurant with views of Guanyin Mountain and the river. At its peak it was full of weddings, family meals, and dates—everyone came to wish upon the water outside the windows.</p>
+        <p data-i18n="work.hai.p2">Its ending was undramatic. Not a fire, not a sudden collapse—just an ordinary notice that the land lease had expired and the landlord reclaimed it. Staff took what they could; the rest was left to time.</p>
+        <p data-i18n="work.hai.p3">The day I entered, sunlight cut through broken window seams onto dusty floors. Chairs still stood in rows, tablecloths yellowed, wall art still hung. Nothing was vandalized—only legally, quietly given up.</p>
+        <p data-i18n="work.hai.p4">In a way that feels harder than decay. Not forgotten, but knowingly left when time was up.</p>
+        <p class="story-closing" data-i18n="work.hai.closing">Some places vanish without needing a reason—only a deadline. And that deadline can be crueler than any disaster.</p>
       </div>
       <div class="work-meta">
-        <div class="meta-item"><span class="meta-label" data-i18n="work.location">地點</span><span class="meta-val" data-i18n="work.hai.loc">新北市淡水區</span></div>
-        <div class="meta-item"><span class="meta-label" data-i18n="work.type">類型</span><span class="meta-val" data-i18n="work.hai.type">廢棄餐廳 · 廢墟探索</span></div>
+        <div class="meta-item"><span class="meta-label" data-i18n="work.location">Location</span><span class="meta-val" data-i18n="work.hai.loc">Tamsui, New Taipei City</span></div>
+        <div class="meta-item"><span class="meta-label" data-i18n="work.type">Type</span><span class="meta-val" data-i18n="work.hai.type">Abandoned restaurant · Ruin exploration</span></div>
       </div>
     </div>
   </section>
@@ -86,7 +98,7 @@
     <div class="lb-counter" id="lbCounter">1 / 5</div>
   </div>
   <footer class="work-footer">
-    <a href="../index.html#portfolio" class="back-btn-footer"><i class="fa-solid fa-arrow-left"></i> <span data-i18n="work.back">返回作品集</span></a>
+    <a href="../index.html#portfolio" class="back-btn-footer"><i class="fa-solid fa-arrow-left"></i> <span data-i18n="work.back">Back to portfolio</span></a>
     <p class="work-footer-copy">&copy; 2026 汐日攝影 XUPICS PHOTOGRAPHY</p>
   </footer>
   <script src="../js/i18n.js"></script>

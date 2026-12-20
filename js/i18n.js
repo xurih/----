@@ -1,7 +1,9 @@
 /* XUPICS PHOTOGRAPHY — i18n (zh / en) */
 (function (global) {
   var STORAGE_KEY = 'xupics-lang';
+  var CHOICE_KEY = 'xupics-lang-chosen';
   var SUPPORTED = { zh: 'zh-TW', en: 'en' };
+  var DEFAULT_LANG = 'en';
 
   var dict = {
     zh: {
@@ -73,6 +75,9 @@
       'lang.label': '繁體中文',
       'lang.zh': '繁體中文',
       'lang.en': 'English',
+      'lang.pickerTitle': '選擇語言',
+      'lang.pickerSub': 'Choose your preferred language',
+      'lang.pickerClose': '關閉',
       'work.back': '返回作品集',
       'work.series': '廢墟攝影 · 系列',
       'work.storyLabel': '故事',
@@ -201,6 +206,9 @@
       'lang.label': 'English',
       'lang.zh': '繁體中文',
       'lang.en': 'English',
+      'lang.pickerTitle': 'Language',
+      'lang.pickerSub': '選擇你偏好的語言',
+      'lang.pickerClose': 'Close',
       'work.back': 'Back to portfolio',
       'work.series': 'Ruin photography · Series',
       'work.storyLabel': 'The Story',
@@ -263,38 +271,55 @@
   };
 
   function normalize(lang) {
-    if (!lang) return 'zh';
+    if (!lang) return DEFAULT_LANG;
     lang = String(lang).toLowerCase();
+    if (lang.indexOf('zh') === 0) return 'zh';
     if (lang.indexOf('en') === 0) return 'en';
-    return 'zh';
+    return DEFAULT_LANG;
   }
 
-  function detect() {
+  function hasChosen() {
+    try { return localStorage.getItem(CHOICE_KEY) === '1'; } catch (e) { return false; }
+  }
+
+  function markChosen() {
+    try { localStorage.setItem(CHOICE_KEY, '1'); } catch (e) {}
+  }
+
+  function detectFromUrl() {
     try {
       var params = new URLSearchParams(window.location.search);
       if (params.get('lang')) return normalize(params.get('lang'));
     } catch (e) {}
+    return null;
+  }
+
+  function detect() {
+    var fromUrl = detectFromUrl();
+    if (fromUrl) return fromUrl;
     try {
       var saved = localStorage.getItem(STORAGE_KEY);
       if (saved) return normalize(saved);
     } catch (e) {}
-    var nav = (navigator.language || 'zh-TW').toLowerCase();
-    return nav.indexOf('en') === 0 ? 'en' : 'zh';
+    return DEFAULT_LANG;
   }
 
   function t(key, lang) {
     lang = normalize(lang || global.XupicsI18n.lang);
-    var table = dict[lang] || dict.zh;
+    var table = dict[lang] || dict.en;
     if (Object.prototype.hasOwnProperty.call(table, key)) return table[key];
+    if (dict.en[key] != null) return dict.en[key];
     if (dict.zh[key] != null) return dict.zh[key];
     return key;
   }
 
-  function apply(lang) {
+  function apply(lang, opts) {
     lang = normalize(lang);
+    opts = opts || {};
     global.XupicsI18n.lang = lang;
     try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
-    document.documentElement.lang = SUPPORTED[lang] || 'zh-TW';
+    if (opts.chosen) markChosen();
+    document.documentElement.lang = SUPPORTED[lang] || 'en';
     document.documentElement.setAttribute('data-lang', lang);
 
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
@@ -339,6 +364,67 @@
     document.dispatchEvent(new CustomEvent('xupics:langchange', { detail: { lang: lang } }));
   }
 
+  function dismissPicker() {
+    var el = document.getElementById('langPicker');
+    if (!el) return;
+    el.classList.remove('is-visible');
+    window.setTimeout(function () {
+      if (el.parentNode) el.parentNode.removeChild(el);
+    }, 280);
+  }
+
+  function chooseLang(lang) {
+    apply(lang, { chosen: true });
+    dismissPicker();
+  }
+
+  function showPicker() {
+    if (document.getElementById('langPicker')) return;
+    var card = document.createElement('div');
+    card.id = 'langPicker';
+    card.className = 'lang-picker';
+    card.setAttribute('role', 'dialog');
+    card.setAttribute('aria-modal', 'false');
+    card.setAttribute('aria-labelledby', 'langPickerTitle');
+    card.innerHTML =
+      '<div class="lang-picker-card">' +
+        '<button type="button" class="lang-picker-close" aria-label="Close" data-lang-dismiss>&times;</button>' +
+        '<p class="lang-picker-kicker">XUPICS</p>' +
+        '<h2 id="langPickerTitle" class="lang-picker-title">Language</h2>' +
+        '<p class="lang-picker-sub">選擇你偏好的語言</p>' +
+        '<div class="lang-picker-actions">' +
+          '<button type="button" class="lang-picker-btn is-primary" data-pick-lang="en">English</button>' +
+          '<button type="button" class="lang-picker-btn" data-pick-lang="zh">繁體中文</button>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(card);
+
+    card.querySelectorAll('[data-pick-lang]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        chooseLang(btn.getAttribute('data-pick-lang'));
+      });
+    });
+    var closeBtn = card.querySelector('[data-lang-dismiss]');
+    if (closeBtn) {
+      closeBtn.addEventListener('click', function () {
+        chooseLang(global.XupicsI18n.lang || DEFAULT_LANG);
+      });
+    }
+
+    requestAnimationFrame(function () {
+      card.classList.add('is-visible');
+    });
+  }
+
+  function maybeShowPicker() {
+    if (hasChosen()) return;
+    if (detectFromUrl()) {
+      markChosen();
+      return;
+    }
+    showPicker();
+  }
+
   function bindSwitchers(root) {
     root = root || document;
     root.querySelectorAll('.lang-switch').forEach(function (wrap) {
@@ -354,7 +440,8 @@
       wrap.querySelectorAll('[data-set-lang]').forEach(function (btn) {
         btn.addEventListener('click', function (e) {
           e.preventDefault();
-          apply(btn.getAttribute('data-set-lang'));
+          apply(btn.getAttribute('data-set-lang'), { chosen: true });
+          dismissPicker();
           wrap.classList.remove('is-open');
           if (toggle) toggle.setAttribute('aria-expanded', 'false');
         });
@@ -376,11 +463,14 @@
     t: t,
     apply: apply,
     bindSwitchers: bindSwitchers,
-    detect: detect
+    detect: detect,
+    hasChosen: hasChosen,
+    showPicker: showPicker
   };
 
   document.addEventListener('DOMContentLoaded', function () {
     bindSwitchers(document);
     apply(global.XupicsI18n.lang);
+    maybeShowPicker();
   });
 })(window);

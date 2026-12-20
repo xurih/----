@@ -1,10 +1,22 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="en">
 <head>
   <!-- domain: xupics.com -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title data-i18n-title="work.bx.metaTitle">八仙水上樂園 — 汐日攝影</title>
+  <script>
+    (function () {
+      try {
+        var l = localStorage.getItem('xupics-lang') || 'en';
+        l = String(l).toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en';
+        document.documentElement.lang = l === 'zh' ? 'zh-TW' : 'en';
+        document.documentElement.setAttribute('data-lang', l);
+      } catch (e) {
+        document.documentElement.lang = 'en';
+      }
+    })();
+  </script>
+  <title data-i18n-title="work.bx.metaTitle">Formosa Fun Coast — XUPICS</title>
   <meta property="og:type" content="article" />
   <meta property="og:title" content="八仙水上樂園 — 汐日攝影" />
   <meta property="og:description" content="有些地方的沉默，不是因為沒有故事，而是因為故事太重，無法開口。八仙水上樂園廢墟攝影紀錄。" />
@@ -30,7 +42,7 @@
 <body>
     <div class="lang-switch work-lang" data-lang-switch>
     <button type="button" class="lang-switch-toggle" aria-expanded="false" aria-haspopup="listbox">
-      <span data-lang-label data-i18n="lang.label">繁體中文</span>
+      <span data-lang-label data-i18n="lang.label">English</span>
       <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
     </button>
     <div class="lang-switch-menu" role="listbox">
@@ -40,34 +52,34 @@
   </div>
 
   <a href="../index.html#portfolio" class="back-btn">
-    <i class="fa-solid fa-arrow-left"></i><span data-i18n="work.back">返回作品集</span>
+    <i class="fa-solid fa-arrow-left"></i><span data-i18n="work.back">Back to portfolio</span>
   </a>
   <section class="work-hero">
     <div class="work-hero-img" style="background-image:url('../八仙樂園作品03/001.png')"></div>
     <div class="work-hero-overlay"></div>
     <div class="work-hero-content">
-      <p class="work-series" data-i18n="work.bx.series">廢墟攝影 · 系列 03</p>
-      <h1 class="work-title" data-i18n="work.baXian">八仙水上樂園</h1>
-      <p class="work-subtitle" data-i18n="work.bx.subtitle">新北市八里區 · 封閉逾十年</p>
+      <p class="work-series" data-i18n="work.bx.series">Ruin photography · Series 03</p>
+      <h1 class="work-title" data-i18n="work.baXian">Formosa Fun Coast</h1>
+      <p class="work-subtitle" data-i18n="work.bx.subtitle">Bali, New Taipei · Closed for over a decade</p>
     </div>
     <div class="work-scroll-hint"><span>SCROLL</span><div class="work-scroll-line"></div></div>
   </section>
   <section class="work-story">
     <div class="work-story-inner">
-      <div class="work-story-label"><span data-i18n="work.storyLabel">故事</span></div>
+      <div class="work-story-label"><span data-i18n="work.storyLabel">The Story</span></div>
       <div class="work-story-text">
-        <h2 class="story-title" data-i18n="work.bx.storyTitle">夏天終結的地方</h2>
-        <h3 class="story-sub" data-i18n="work.bx.sub1">停在 2015 年的滑水道</h3>
-        <p data-i18n="work.bx.p1">2015 年 6 月 27 日，一場派對的粉塵引發大規模塵爆，造成數百人傷亡。從那天起，八仙水上樂園的閘門再也沒有打開過。滑水道還在，水池還在，只是所有的笑聲都在那個夏夜永遠停住了。</p>
-        <h3 class="story-sub" data-i18n="work.bx.sub2">廢棄的遊樂設施</h3>
-        <p data-i18n="work.bx.p2">走進這片廢棄的樂園，巨大的滑水道在雜草中靜靜佇立，油漆一片片剝落，裸露出生鏽的骨架。那些曾經承載無數歡呼聲的造浪池，如今只剩積水與青苔。太陽傘架歪斜著，彷彿還在等待下一個夏天的旅客。</p>
-        <h3 class="story-sub" data-i18n="work.bx.sub3">記憶與傷痛的共存</h3>
-        <p data-i18n="work.bx.p3">這裡的廢墟與其他廢棄場所不同——它不是被時間緩慢遺忘的，而是在一個瞬間被迫靜止的。每一道鏽跡、每一株野草，都是那個夏夜留下的無聲印記。攝影在這裡不只是記錄，更是一種面對的方式。</p>
-        <p class="story-closing" data-i18n="work.bx.closing">有些地方的沉默，不是因為沒有故事，而是因為故事太重，無法開口。</p>
+        <h2 class="story-title" data-i18n="work.bx.storyTitle">Where summer ended</h2>
+        <h3 class="story-sub" data-i18n="work.bx.sub1">A water slide stopped in 2015</h3>
+        <p data-i18n="work.bx.p1">On 27 June 2015, colored powder at a party ignited a massive dust explosion, injuring hundreds. From that day the gates never opened again. The slides and pools remain—but every laugh stopped that summer night.</p>
+        <h3 class="story-sub" data-i18n="work.bx.sub2">Abandoned rides</h3>
+        <p data-i18n="work.bx.p2">Inside the closed park, giant slides stand among weeds, paint peeling to rusted frames. Wave pools that once held cheers now hold stagnant water and moss. Umbrella frames lean as if still waiting for next summer’s guests.</p>
+        <h3 class="story-sub" data-i18n="work.bx.sub3">Memory and pain together</h3>
+        <p data-i18n="work.bx.p3">This ruin is different—it was not slowly forgotten, but forced still in an instant. Every rust mark and wild plant is a silent imprint of that night. Photography here is not only record, but a way of facing it.</p>
+        <p class="story-closing" data-i18n="work.bx.closing">Some places stay silent not because they have no story, but because the story is too heavy to speak.</p>
       </div>
       <div class="work-meta">
-        <div class="meta-item"><span class="meta-label" data-i18n="work.location">地點</span><span class="meta-val" data-i18n="work.bx.loc">新北市八里區</span></div>
-        <div class="meta-item"><span class="meta-label" data-i18n="work.type">類型</span><span class="meta-val" data-i18n="work.bx.type">廢棄樂園 · 廢墟探索</span></div>
+        <div class="meta-item"><span class="meta-label" data-i18n="work.location">Location</span><span class="meta-val" data-i18n="work.bx.loc">Bali District, New Taipei City</span></div>
+        <div class="meta-item"><span class="meta-label" data-i18n="work.type">Type</span><span class="meta-val" data-i18n="work.bx.type">Abandoned park · Ruin exploration</span></div>
       </div>
     </div>
   </section>
@@ -87,7 +99,7 @@
     <div class="lb-counter" id="lbCounter">1 / 4</div>
   </div>
   <footer class="work-footer">
-    <a href="../index.html#portfolio" class="back-btn-footer"><i class="fa-solid fa-arrow-left"></i> <span data-i18n="work.back">返回作品集</span></a>
+    <a href="../index.html#portfolio" class="back-btn-footer"><i class="fa-solid fa-arrow-left"></i> <span data-i18n="work.back">Back to portfolio</span></a>
     <p class="work-footer-copy">&copy; 2026 汐日攝影 XUPICS PHOTOGRAPHY</p>
   </footer>
   <script src="../js/i18n.js"></script>
