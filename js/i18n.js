@@ -8,7 +8,7 @@
   var dict = {
     zh: {
       'meta.title': '汐日攝影 | XUPICS PHOTOGRAPHY',
-      'meta.description': '汐日攝影始於 2017 年，拍攝建築，也記錄人們離開後留下的痕跡。',
+      'meta.description': '汐日攝影始於 2017 年，拍攝建築，也記錄人們離開後留下的痕跡。廢墟攝影作品集。',
       'nav.home': '首頁',
       'nav.about': '關於',
       'nav.portfolio': '作品集',
@@ -138,8 +138,8 @@
       'work.bali.type': '廢棄溫泉會館 · 廢墟探索'
     },
     en: {
-      'meta.title': 'XUPICS PHOTOGRAPHY',
-      'meta.description': 'XUPICS Photography began in 2017, photographing architecture and the traces left after people depart.',
+      'meta.title': 'XUPICS PHOTOGRAPHY | 汐日攝影',
+      'meta.description': 'XUPICS Photography (汐日攝影) began in 2017, photographing architecture and the traces left after people depart.',
       'nav.home': 'Home',
       'nav.about': 'About',
       'nav.portfolio': 'Portfolio',

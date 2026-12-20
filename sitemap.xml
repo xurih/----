@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://xupics.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xupics.com/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xupics.com/?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xupics.com/" />
+  </url>
+  <url>
+    <loc>https://xupics.com/?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xupics.com/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xupics.com/?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xupics.com/" />
+  </url>
+  <url>
+    <loc>https://xupics.com/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xupics.com/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xupics.com/?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xupics.com/" />
+  </url>
+  <url>
+    <loc>https://xupics.com/works/hai-zhong-tian</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xupics.com/works/hai-zhong-tian?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xupics.com/works/hai-zhong-tian?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/works/hai-zhong-tian?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xupics.com/works/hai-zhong-tian" />
+  </url>
+  <url>
+    <loc>https://xupics.com/works/hai-zhong-tian?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xupics.com/works/hai-zhong-tian?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xupics.com/works/hai-zhong-tian?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/works/hai-zhong-tian?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xupics.com/works/hai-zhong-tian" />
+  </url>
+  <url>
+    <loc>https://xupics.com/works/di-zhong-hai</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xupics.com/works/di-zhong-hai?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xupics.com/works/di-zhong-hai?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/works/di-zhong-hai?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xupics.com/works/di-zhong-hai" />
+  </url>
+  <url>
+    <loc>https://xupics.com/works/di-zhong-hai?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xupics.com/works/di-zhong-hai?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xupics.com/works/di-zhong-hai?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/works/di-zhong-hai?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xupics.com/works/di-zhong-hai" />
+  </url>
+  <url>
+    <loc>https://xupics.com/works/ba-xian</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xupics.com/works/ba-xian?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xupics.com/works/ba-xian?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/works/ba-xian?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xupics.com/works/ba-xian" />
+  </url>
+  <url>
+    <loc>https://xupics.com/works/ba-xian?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xupics.com/works/ba-xian?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xupics.com/works/ba-xian?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/works/ba-xian?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xupics.com/works/ba-xian" />
+  </url>
+  <url>
+    <loc>https://xupics.com/works/bali</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xupics.com/works/bali?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xupics.com/works/bali?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/works/bali?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xupics.com/works/bali" />
+  </url>
+  <url>
+    <loc>https://xupics.com/works/bali?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xupics.com/works/bali?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xupics.com/works/bali?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/works/bali?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xupics.com/works/bali" />
+  </url>
+</urlset>

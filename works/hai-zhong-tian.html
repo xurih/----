@@ -7,7 +7,9 @@
   <script>
     (function () {
       try {
-        var l = localStorage.getItem('xupics-lang') || 'en';
+        var params = new URLSearchParams(window.location.search);
+        var fromUrl = params.get('lang');
+        var l = fromUrl || localStorage.getItem('xupics-lang') || 'en';
         l = String(l).toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en';
         document.documentElement.lang = l === 'zh' ? 'zh-TW' : 'en';
         document.documentElement.setAttribute('data-lang', l);
@@ -17,6 +19,11 @@
     })();
   </script>
   <title data-i18n-title="work.hai.metaTitle">Hai Zhong Tian — XUPICS</title>
+  <link rel="canonical" href="https://xupics.com/works/hai-zhong-tian" />
+  <link rel="alternate" hreflang="en" href="https://xupics.com/works/hai-zhong-tian?lang=en" />
+  <link rel="alternate" hreflang="zh-TW" href="https://xupics.com/works/hai-zhong-tian?lang=zh" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/works/hai-zhong-tian?lang=zh" />
+  <link rel="alternate" hreflang="x-default" href="https://xupics.com/works/hai-zhong-tian" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="海中天 — 汐日攝影" />
   <meta property="og:description" content="有些地方的消失，不需要理由，只需要一個期限。淡水海中天餐廳廢墟攝影紀錄。" />
@@ -25,7 +32,7 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:url" content="https://xupics.com/works/hai-zhong-tian.html" />
-  <meta property="og:site_name" content="汐日攝影 XUPICS PHOTOGRAPHY" />
+  <meta property="og:site_name" content="XUPICS PHOTOGRAPHY | 汐日攝影" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="海中天 — 汐日攝影" />
   <meta name="twitter:description" content="有些地方的消失，不需要理由，只需要一個期限。淡水海中天餐廳廢墟攝影紀錄。" />

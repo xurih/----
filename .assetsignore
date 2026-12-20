@@ -1,0 +1,10 @@
+worker.js
+wrangler.toml
+.git
+.gitignore
+README.md
+seo
+.wrangler
+**/.DS_Store
+**/*.map
+**/*.pid
