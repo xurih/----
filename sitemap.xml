@@ -78,4 +78,18 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/works/bali?lang=zh" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xupics.com/works/bali" />
   </url>
+  <url>
+    <loc>https://xupics.com/works/green-bay</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xupics.com/works/green-bay?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xupics.com/works/green-bay?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/works/green-bay?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xupics.com/works/green-bay" />
+  </url>
+  <url>
+    <loc>https://xupics.com/works/green-bay?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xupics.com/works/green-bay?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xupics.com/works/green-bay?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://xupics.com/works/green-bay?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xupics.com/works/green-bay" />
+  </url>
 </urlset>
